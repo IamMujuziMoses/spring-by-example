@@ -356,12 +356,4 @@ The project's progress is tracked in [ROADMAP.md](ROADMAP.md), where you can see
 
 ---
 
-## License
-
-This project is licensed under the MIT License.
-
-See the [LICENSE](LICENSE) file for details.
-
----
-
 #### [Back To Top ⬆️](#spring-by-example)
